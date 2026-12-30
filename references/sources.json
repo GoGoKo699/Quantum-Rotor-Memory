@@ -1,0 +1,46 @@
+[
+  {
+    "id": "Bisio2011",
+    "author": "Alessandro Bisio, Giacomo Mauro D’Ariano, Paolo Perinotti and Michal Sedlak",
+    "title": "Memory cost of quantum protocols",
+    "url": "https://arxiv.org/abs/1112.3853",
+    "role": "This establishes a strategy-level treatment of coherent memory in the presence of classical side information. A collection of independent single-cut compression arguments need not give a single consistent protocol. The angular-packet simulation here is causal across the whole sequence."
+  },
+  {
+    "id": "Namiki2012",
+    "author": "Ryo Namiki and Yuuki Tokunaga",
+    "title": "Schmidt-number benchmark for genuine quantum memories and gates",
+    "url": "https://arxiv.org/abs/1202.0346",
+    "role": "Schmidt number constrains the entanglement a memory can transmit. The rotor-specific challenge is to retrieve the stored label without access to the rotor at readout."
+  },
+  {
+    "id": "Giarmatzi2018",
+    "author": "Christina Giarmatzi and Fabio Costa",
+    "title": "Witnessing quantum memory in non-Markovian processes",
+    "url": "https://arxiv.org/abs/1811.03722",
+    "role": "Their process-matrix framework relates entanglement across time to the need for quantum memory. Here the operational dimension itself is quantified through the arithmetic of the rotation."
+  },
+  {
+    "id": "Watrous2018",
+    "title": "The Theory of Quantum Information",
+    "author": "John Watrous",
+    "year": 2018,
+    "chapter": 6,
+    "url": "https://cs.uwaterloo.ca/~watrous/TQI/TQI.6.pdf"
+  },
+  {
+    "title": "Quantum-Bath-Memory-Gap",
+    "url": "https://github.com/GoGoKo699/Quantum-Bath-Memory-Gap",
+    "role": "compares tensor-network description size with operational memory for a programmed parity process. The rotor instead has two fixed generators, and its resonance determines the cost across all time cuts."
+  },
+  {
+    "title": "Four-Interval-Noise-Witness",
+    "url": "https://github.com/GoGoKo699/Four-Interval-Noise-Witness",
+    "role": "rules out preselected random classical schedules. The classical records in this simulation can be updated after every visit."
+  },
+  {
+    "title": "Bosonic-Phase-Memory",
+    "url": "https://github.com/GoGoKo699/Bosonic-Phase-Memory",
+    "role": "optimizes storage through a supplied random phase channel. Here arbitrary controls drive the memory whose behavior must be reproduced."
+  }
+]

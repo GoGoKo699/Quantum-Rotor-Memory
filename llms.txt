@@ -1,0 +1,14 @@
+# How much quantum memory does a rotor need?
+
+Can a finite quantum device reproduce every experiment on a hidden rotor that receives controlled shifts and rotations?
+
+Yes. The least coherent dimension at fixed small error depends on the closest rational resonances at the chosen horizon. Rational rotation angles take bounded memory. For a badly approximable irrational such as the golden ratio, dimension grows linearly with the number of visits, even with unlimited classical records. The simulator reproduces arbitrary adaptive interventions on the control probes of one rotor initially at zero momentum. The error is fixed, the rotation is known and no coherent storage outside the counted register is allowed.
+
+- Story and worked regime — README.md
+- Precise theorem and assumptions — science/model.md
+- Construction, converse and mathematical dependencies — science/result.md
+- Literature and limits of comparison — references/README.md and references/sources.json
+- Study route — learning/BRIDGE.md and learning/MILESTONES.md
+- Reproduction — verification/README.md and verify.py
+
+The check compares every pair of length-three rotor paths with a direct simulation on three rational phase grids.

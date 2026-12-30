@@ -13,7 +13,7 @@ A simulator may use general instruments, unlimited classical storage and a coher
 
 ## A resonance law
 
-Let $\|x\|_{\mathbb Z}$ be distance to the nearest integer. Define
+Let $\Vert x\Vert_{\mathbb Z}$ be distance to the nearest integer. Define
 
 ```math
  R_N=\min\left\{N,\ \min_{1\le q\le N}
@@ -23,7 +23,7 @@ Let $\|x\|_{\mathbb Z}$ be distance to the nearest integer. Define
 Then $D_\epsilon=\Theta_\epsilon(R_N)$ uniformly in N and $\alpha$. Memory in qubits is the ceiling of the base-two logarithm of the dimension.
 
 * At a reduced rational p/q and $N\ge q$, the scale is q. A classical angle and q coherent levels simulate exactly.
-* If $q\|q\alpha\|_{\mathbb Z}$ has a strictly positive lower bound, the dimension grows linearly with N. The golden ratio is an example. For nearest integer p the nonzero integer $p^2-pq-q^2$ factors into the two conjugate errors, the larger of which is $O(q)$.
+* If $q\Vert q\alpha\Vert_{\mathbb Z}$ has a strictly positive lower bound, the dimension grows linearly with N. The golden ratio is an example. For nearest integer p the nonzero integer $p^2-pq-q^2$ factors into the two conjugate errors, the larger of which is $O(q)$.
 * At fixed q with a small offset $\delta=\alpha-p/q$, the candidate cost is $q(1+N^2|\delta|)$ when $q|\delta|\le1/2$. Another denominator can still be better. For example $\alpha=N^{-3/2}$ gives order $\sqrt N$ since no $q\le N$ wraps around at large N.
 
 The limit concerns repeated access to a linear momentum phase and a translation. A quadratic free-rotor phase or loss of the probe between visits changes the model.

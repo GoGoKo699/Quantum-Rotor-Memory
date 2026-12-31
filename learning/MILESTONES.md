@@ -73,3 +73,7 @@ Follow [the proof](../science/result.md) in the order below. Use [the finite che
 **M30 · How does the optimal resource depend on rotation?** Minimize the causal simulation cost and compare it with the extracted entanglement at exact and near resonances.
 
 [Return to the question](../README.md)
+
+## Applying the final milestone to [the cost of simulating rotor parity](../science/rotor-parity.md)
+
+Use John Watrous, [*The Theory of Quantum Information*, chapter 6](https://cs.uwaterloo.ca/~watrous/TQI/TQI.6.pdf) (Cambridge, 2018) for separable states and bipartite entanglement. Track which early strings share a final momentum, then compute the sign from r² waits. Compare your calculation with the [finite check](../verification/check_rotor_parity.py).

@@ -8,6 +8,10 @@ At a rotation of one third of a turn, a three-level system and classical randomn
 
 The simulator reproduces arbitrary adaptive interventions on the control probes of one rotor initially at zero momentum. The error is fixed, the rotation is known and no coherent storage outside the counted register is allowed.
 
+## [The cost of simulating rotor parity](science/rotor-parity.md)
+
+With r³ visits at 1/(2r²) turns, the logarithm of the exact signed cost grows as r³. A final parity test detects more coherence than the disjoint-loop test. The [joint analysis](science/rotor-parity.md) connects this model with [Quantum-Phase-Programming-Cost](https://github.com/GoGoKo699/Quantum-Phase-Programming-Cost).
+
 ## Read and check
 
 Start with [the physical model and theorem](science/model.md) or go directly to [the proof](science/result.md). The [source comparison](references/README.md) identifies the inherited tools. For a guided route, use [the learning bridge](learning/BRIDGE.md) and [30 milestones](learning/MILESTONES.md).
